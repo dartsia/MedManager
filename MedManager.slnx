@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MedManager.Application/MedManager.Application.csproj" />
+  <Project Path="MedManager.Domain/MedManager.Domain.csproj" />
+  <Project Path="MedManager.Infrastructure/MedManager.Infrastructure.csproj" />
+  <Project Path="MedManager.Tests/MedManager.Tests.csproj" />
+  <Project Path="MedManager/MedManager.Web.csproj" />
+</Solution>
