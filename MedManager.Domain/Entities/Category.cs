@@ -13,5 +13,11 @@
         public Guid? ParentCategoryId { get; set; }
 
         public Category? ParentCategory { get; set; }
+
+        public List<Category>? ChildCategories { get; set; }
+
+        public ICollection<MedicationCategory> MedicationCategories { get; set; } = [];
+
+        public ICollection<UserCategory> UserCategories { get; set; } = [];
     }
 }

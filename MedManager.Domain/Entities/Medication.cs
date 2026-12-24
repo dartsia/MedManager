@@ -17,5 +17,9 @@
         public double DosageMg { get; set; }
 
         public string? Instructions { get; set; }
+
+        public ICollection<MedicationCategory> MedicationCategories { get; set; } = [];
+
+        public ICollection<UserMedication> UserMedications { get; set; } = [];
     }
 }
